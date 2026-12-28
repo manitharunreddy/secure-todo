@@ -108,3 +108,49 @@ Every meaningful development step will include:
 - Git commit and push
 
 This documentation will evolve throughout the project.
+## 8. Detailed Documentation
+
+This section contains step-by-step learning guides explaining
+the concepts, implementation process and internal working
+of our backend application.
+
+| No. | Topic | Documentation |
+|---|---|---|
+| 1 | Spring Boot Project Setup | [Read Guide](docs/spring-boot-project-setup.md) |
+
+## Maven Import and Compilation Verification
+
+The generated Spring Boot project was successfully imported
+into IntelliJ IDEA as a Maven module.
+
+### Compilation Command
+
+Navigate to the backend directory and execute:
+
+    cd backend
+    mvn compile
+
+### Compilation Result
+
+    Compiling 1 source file with javac
+    Release: Java 17
+    Output directory: target/classes
+    BUILD SUCCESS
+    Total time: 7.470 s
+
+### Internal Execution Flow
+
+1. Maven reads pom.xml.
+2. Maven resolves the required dependencies.
+3. The Java compiler compiles the source code.
+4. Compiled bytecode is stored in target/classes.
+5. Maven reports BUILD SUCCESS.
+
+The target directory contains generated build files and
+is excluded from Git using .gitignore.
+
+Successful compilation does not mean the application
+server has started or the database connection is working.
+
+Application startup and database connectivity will be
+verified in subsequent steps.
