@@ -143,3 +143,6 @@ java -jar target/secure-todo-0.0.1-SNAPSHOT.jar
 - Generated target/ files must not be committed.
 
 This guide records the supplied project configuration and command outputs; it does not claim independent runtime or security verification.
+
+
+| Maven and POM Guide | [Read Guide](docs/maven-and-pom-guide.md) |
