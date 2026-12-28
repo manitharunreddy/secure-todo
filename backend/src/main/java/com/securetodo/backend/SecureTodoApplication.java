@@ -8,6 +8,8 @@ public class SecureTodoApplication {
 
 	public static void main(String[] args) {
 		SpringApplication.run(SecureTodoApplication.class, args);
+		System.out.println(System.getProperty("app.name"));
+
 	}
 
 }
