@@ -1,0 +1,27 @@
+# IntelliJ IDEA configuration
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Maven generated build output
+target/
+
+# Compiled Java bytecode
+*.class
+
+# Application log files
+*.log
+
+# Sensitive environment variables
+.env
+.env.*
+!.env.example
+
+# Local application configuration
+application-local.properties
+application-local.yml
+
+# Operating system generated files
+.DS_Store
+Thumbs.db
